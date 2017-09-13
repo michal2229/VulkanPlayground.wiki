@@ -3,16 +3,16 @@
 ### ROADMAP - DONE
 * setup build system
 * make minor changes in chosen scene (instancing -> instancing-229)
-* changing way of generating rings
-* changing shaders behavior - point light instead of inf light
-* making simple animation - moving light
-* adding models (sun model, cage construct)
-* enabling MSAA
-* fixing text overlay with MSAA enabled
+* changing way of generating rings (instancing-229)
+* changing shaders behavior - point light instead of inf light (instancing-229)
+* making simple animation - moving light (instancing-229)
+* adding models (sun model, cage construct) (instancing-229)
+* enabling MSAA (instancing-229)
+* fixing text overlay with MSAA enabled (instancing-229)
 * making new scene (static baked scene)
-* using many samplers for various material properties
-* baking textures (UV'd and envmaps) in blender
-* using normalmap and reflection from envmap
+* using many samplers for various material properties (static baked scene)
+* baking textures (UV'd and envmaps) in blender (static baked scene)
+* using normalmap and reflection from envmap (static baked scene)
 
 ### ROADMAP - TODO
 * make offscreen rendering
